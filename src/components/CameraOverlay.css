@@ -1,0 +1,73 @@
+.camera-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.overlay-header {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-size: 12px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  opacity: 0.5;
+}
+
+.check-item.valid {
+  opacity: 1;
+  color: #4CAF50; /* Vert pour valide */
+}
+
+.check-item.ok {
+  opacity: 1;
+  color: #FFC107; /* Orange pour ok */
+}
+
+.check-item.invalid {
+  opacity: 1;
+  color: #F44336; /* Rouge pour invalide */
+}
+
+.check-icon {
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.face-outline {
+  width: 200px;
+  height: 270px;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.3s ease;
+}
+
+.face-outline.valid {
+  border-color: #4CAF50; /* Vert */
+}
+
+.face-outline.ok {
+  border-color: #FFC107; /* Orange */
+}
+
+.face-outline.invalid {
+  border-color: #F44336; /* Rouge */
+}
